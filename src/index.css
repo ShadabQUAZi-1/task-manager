@@ -1,0 +1,2 @@
+/* If not using PostCSS, import the compiled Tailwind CSS instead */
+@import "tailwindcss";
